@@ -4,7 +4,7 @@ import axios from "axios"
 
 // ✅ Create a reusable axios instance
 const axiosInstance = axios.create({
-  baseURL: "http://localhost:5000/api", // 🔗 Your backend base URL
+  baseURL: "https://blood-bank-b.onrender.com/api", // 🔗 Your backend base URL
   headers: {
     "Content-Type": "application/json",
   },
